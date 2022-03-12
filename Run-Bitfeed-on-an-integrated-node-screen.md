@@ -33,6 +33,7 @@ From v2.2.1, Bitfeed supports the following URL parameters for configuration:
 |-|-|-|-|
 |vbytes|boolean|`false`|enable "size by vbytes" mode|
 |colorByFee|boolean|`false`|enable "color by fee rate" mode|
+|blocksEnabled|boolean|`true`|show latest block visualization (`false` recommended for very small screens)|
 |darkMode|boolean|`true`|enable dark mode|
 |showNetworkStatus|boolean|`true`|show the network status indicator|
 |showFx|boolean|`true`|show the current fiat exchange rate|
