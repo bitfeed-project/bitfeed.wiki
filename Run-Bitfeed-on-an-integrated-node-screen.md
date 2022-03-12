@@ -25,6 +25,23 @@ and add this line at the end of the file:
 @reboot sleep 30 ; startx & sleep 10 ; DISPLAY=:0 /usr/bin/chromium --no-sandbox --noerrdialogs --disable-infobars --enable-features=OverlayScrollbar --kiosk http://127.0.0.1:8314 &
 ```
 
+### Configure settings
+
+From v2.2.1, Bitfeed supports the following URL parameters for configuration:
+
+|param|type|default|comment|
+|-|-|-|-|
+|vbytes|boolean|`false`|enable "size by vbytes" mode|
+|colorByFee|boolean|`false`|enable "color by fee rate" mode|
+|darkMode|boolean|`true`|enable dark mode|
+|showNetworkStatus|boolean|`true`|show the network status indicator|
+|showFx|boolean|`true`|show the current fiat exchange rate|
+|currency|string|`USD`|set the fiat currency by 3 letter currency code|
+|showMessages|boolean|`true`|show the message bar/carousel|
+
+Use like
+`http://127.0.0.1:8314?vbytes&showNetworkstatus=false&currency=EUR`
+
 ### Troubleshooting
 
 #### Stop the ride, I want to get off!
