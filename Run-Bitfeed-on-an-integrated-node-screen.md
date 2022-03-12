@@ -35,7 +35,7 @@ From v2.2.1, Bitfeed supports the following URL parameters for configuration:
 |colorByFee|boolean|`false`|enable "color by fee rate" mode|
 |blocksEnabled|boolean|`true`|show latest block visualization (`false` recommended for very small screens)|
 |darkMode|boolean|`true`|enable dark mode|
-|showNetworkStatus|boolean|`true`|show the network status indicator|
+|showNetworkStatus|boolean|`true`|show the network status indicator (`false` recommended for very small screens)|
 |showFx|boolean|`true`|show the current fiat exchange rate|
 |currency|string|`USD`|set the fiat currency by 3 letter currency code|
 |showMessages|boolean|`true`|show the message bar/carousel|
